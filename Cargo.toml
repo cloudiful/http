@@ -1,0 +1,15 @@
+[package]
+name = "cloudiful-http"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+repository = "https://github.com/cloudiful/http"
+
+[features]
+default = []
+compression-br = ["tower-http/compression-br"]
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false }
+tower-http = { version = "0.7.1", default-features = false, features = ["compression-gzip", "compression-zstd"] }

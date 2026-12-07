@@ -1,0 +1,12 @@
+[package]
+name = "SERVICE_NAME"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+axum = "0.8.9"
+cloudiful-http = { git = "https://github.com/cloudiful/http", rev = "HTTP_REV" }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "signal"] }
