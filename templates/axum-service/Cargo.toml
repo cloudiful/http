@@ -8,5 +8,5 @@ publish = false
 
 [dependencies]
 axum = "0.8.9"
-cloudiful-http = { git = "https://github.com/cloudiful/http", rev = "HTTP_REV" }
+cloudiful-http = { git = "https://forgejo.cloud1ful.com/crates/http.git", rev = "HTTP_REV" }
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "signal"] }
